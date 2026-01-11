@@ -1,5 +1,5 @@
 TEAM - ONEX
-Èlenovia:
-- Petr Švimberskı
-- Karel Vrábík
-- Enriko Hricík
+Members:
+- Petr Å vimberskÃ½
+- Karel VrÃ¡bÃ­k
+- Enriko HricÃ­k
